@@ -2,7 +2,7 @@
 
 Fresh IT and cybersecurity roles in Nigeria, picked by **Coach AY** (Ayomide Oluwaga) for the people I mentor.
 
-Every drop lists the role, **what the employer is actually asking for**, and **how to apply**. Updated every Monday, Wednesday and Friday.
+Every drop lists the role, **what the employer is actually asking for**, and **how to apply**. A new **#JobOfTheDay** every day, Monday to Saturday, broken down so you can apply properly.
 
 ## 📂 Job drops
 
