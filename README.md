@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 3 Dec 2026 | Day 1 (IT Support & Networking): IT Support Officer, Renmoney | [jobs/2026-12-03.md](jobs/2026-12-03.md) |
 | 2 Dec 2026 | 6 roles in Lagos: ICT Intern (IOM) to SRE (Renmoney) | [jobs/2026-12-02.md](jobs/2026-12-02.md) |
 | 23 Nov 2026 | 6 roles in Lagos: SOC Intern to Senior AppSec (Paystack) | [jobs/2026-11-23.md](jobs/2026-11-23.md) |
 | 21 Nov 2026 | 6 roles in Lagos: IT Support to Senior SOC | [jobs/2026-11-21.md](jobs/2026-11-21.md) |
