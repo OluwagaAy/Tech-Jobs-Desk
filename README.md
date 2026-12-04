@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 4 Dec 2026 | Day 2 (GRC & Audit): IT Audit Officer, Vatebra Limited | [jobs/2026-12-04.md](jobs/2026-12-04.md) |
 | 3 Dec 2026 | Day 1 (IT Support & Networking): IT Support Officer, Renmoney | [jobs/2026-12-03.md](jobs/2026-12-03.md) |
 | 2 Dec 2026 | 6 roles in Lagos: ICT Intern (IOM) to SRE (Renmoney) | [jobs/2026-12-02.md](jobs/2026-12-02.md) |
 | 23 Nov 2026 | 6 roles in Lagos: SOC Intern to Senior AppSec (Paystack) | [jobs/2026-11-23.md](jobs/2026-11-23.md) |
