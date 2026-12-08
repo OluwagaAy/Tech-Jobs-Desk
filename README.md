@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 8 Dec 2026 | Day 5 (Cloud & DevOps): IT Support and DevOps Engineer, Crown Interactive | [jobs/2026-12-08.md](jobs/2026-12-08.md) |
 | 7 Dec 2026 | Day 4 (Cybersecurity): Cybersecurity Expert (remote), Turing | [jobs/2026-12-07.md](jobs/2026-12-07.md) |
 | 5 Dec 2026 | Day 3 (Cybersecurity): Security Operations Center Analyst, Zoracom | [jobs/2026-12-05.md](jobs/2026-12-05.md) |
 | 4 Dec 2026 | Day 2 (GRC & Audit): IT Audit Officer, Vatebra Limited | [jobs/2026-12-04.md](jobs/2026-12-04.md) |
