@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 10 Dec 2026 | Day 7 (IT Support & Networking): IT Support & Digital Infrastructure Officer, Earl Consulting Lagos | [jobs/2026-12-10.md](jobs/2026-12-10.md) |
 | 9 Dec 2026 | Day 6 (Data Analytics): Business Intelligence Analyst, Rome Business School Nigeria | [jobs/2026-12-09.md](jobs/2026-12-09.md) |
 | 8 Dec 2026 | Day 5 (Cloud & DevOps): IT Support and DevOps Engineer, Crown Interactive | [jobs/2026-12-08.md](jobs/2026-12-08.md) |
 | 7 Dec 2026 | Day 4 (Cybersecurity): Cybersecurity Expert (remote), Turing | [jobs/2026-12-07.md](jobs/2026-12-07.md) |
