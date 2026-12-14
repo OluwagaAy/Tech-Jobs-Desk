@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 14 Dec 2026 | Day 9 (Cybersecurity): IT Security Analyst / SOC Engineer, Dangote Industries | [jobs/2026-12-14.md](jobs/2026-12-14.md) |
 | 12 Dec 2026 | Day 8 (GRC & Audit): Governance, Risk and Compliance (GRC) Officer, Dangote Industries | [jobs/2026-12-12.md](jobs/2026-12-12.md) |
 | 10 Dec 2026 | Day 7 (IT Support & Networking): IT Support & Digital Infrastructure Officer, Earl Consulting Lagos | [jobs/2026-12-10.md](jobs/2026-12-10.md) |
 | 9 Dec 2026 | Day 6 (Data Analytics): Business Intelligence Analyst, Rome Business School Nigeria | [jobs/2026-12-09.md](jobs/2026-12-09.md) |
