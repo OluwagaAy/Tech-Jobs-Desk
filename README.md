@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 17 Dec 2026 | Day 12 (IT Support & Networking): Network Operations Center (NOC) Officer, Moytel Consultants Limited | [jobs/2026-12-17.md](jobs/2026-12-17.md) |
 | 16 Dec 2026 | Day 11 (Data Analytics): Data Analyst, Sundry Foods Limited | [jobs/2026-12-16.md](jobs/2026-12-16.md) |
 | 15 Dec 2026 | Day 10 (Cloud & DevOps): Junior DevOps Engineer, Troven Solution Services Ltd | [jobs/2026-12-15.md](jobs/2026-12-15.md) |
 | 14 Dec 2026 | Day 9 (Cybersecurity): IT Security Analyst / SOC Engineer, Dangote Industries | [jobs/2026-12-14.md](jobs/2026-12-14.md) |
