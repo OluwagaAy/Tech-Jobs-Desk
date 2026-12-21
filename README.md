@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 21 Dec 2026 | Day 15 (Cybersecurity): Fortinet Presales Engineer (Cybersecurity), Softbridge Digital Solutions Limited | [jobs/2026-12-21.md](jobs/2026-12-21.md) |
 | 19 Dec 2026 | Day 14 (Cybersecurity): Cyber Security Engineer, Prolato Technologies Limited | [jobs/2026-12-19.md](jobs/2026-12-19.md) |
 | 18 Dec 2026 | Day 13 (GRC & Audit): Risk-Based / System Auditor, RightShore Africa | [jobs/2026-12-18.md](jobs/2026-12-18.md) |
 | 17 Dec 2026 | Day 12 (IT Support & Networking): Network Operations Center (NOC) Officer, Moytel Consultants Limited | [jobs/2026-12-17.md](jobs/2026-12-17.md) |
