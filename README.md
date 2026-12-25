@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 25 Dec 2026 | Day 18 (GRC & Audit): IT Governance Specialist, GVA Partners | [jobs/2026-12-25.md](jobs/2026-12-25.md) |
 | 23 Dec 2026 | Day 17 (Data Analytics): Data Analyst, OPay Digital Services Limited | [jobs/2026-12-23.md](jobs/2026-12-23.md) |
 | 22 Dec 2026 | Day 16 (Cloud & DevOps): DevOps Engineer, GV Alliance Partners | [jobs/2026-12-22.md](jobs/2026-12-22.md) |
 | 21 Dec 2026 | Day 15 (Cybersecurity): Fortinet Presales Engineer (Cybersecurity), Softbridge Digital Solutions Limited | [jobs/2026-12-21.md](jobs/2026-12-21.md) |
