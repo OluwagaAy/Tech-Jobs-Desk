@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 30 Dec 2026 | Day 22 (Data Analytics): Data Analyst, AfriVacx Health Aid Foundation | [jobs/2026-12-30.md](jobs/2026-12-30.md) |
 | 29 Dec 2026 | Day 21 (Cloud & DevOps): DevOps and Cloud Engineer, Virtual Nation | [jobs/2026-12-29.md](jobs/2026-12-29.md) |
 | 28 Dec 2026 | Day 20 (Cybersecurity): Senior IAM Engineer, Maitsys | [jobs/2026-12-28.md](jobs/2026-12-28.md) |
 | 26 Dec 2026 | Day 19 (Cybersecurity): Security Engineer, Kredete | [jobs/2026-12-26.md](jobs/2026-12-26.md) |
