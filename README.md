@@ -8,6 +8,7 @@ Every drop lists the role, **what the employer is actually asking for**, and **h
 
 | Date | Roles | File |
 |---|---|---|
+| 2 Jan 2027 | Day 25 (Cybersecurity): Security Professional, LagoSmart Networks Limited | [jobs/2027-01-02.md](jobs/2027-01-02.md) |
 | 1 Jan 2027 | Day 24 (GRC & Audit): Senior Information Technology Auditor, CapitalSage Holdings | [jobs/2027-01-01.md](jobs/2027-01-01.md) |
 | 31 Dec 2026 | Day 23 (IT Support & Networking): Associate, IT Operations, NewGlobe | [jobs/2026-12-31.md](jobs/2026-12-31.md) |
 | 30 Dec 2026 | Day 22 (Data Analytics): Data Analyst, AfriVacx Health Aid Foundation | [jobs/2026-12-30.md](jobs/2026-12-30.md) |
